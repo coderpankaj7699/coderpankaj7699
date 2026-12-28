@@ -2,12 +2,7 @@
 
 \<h3 align="center">Data Science | Generative AI | Agentic AI | Machine Learning\</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=coderpankaj7699&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=coderpankaj7699\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" alt="Profile Views" />
-&#x20; \<img src="[https://img.shields.io/github/followers/coderpankaj7699?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/coderpankaj7699?label=Followers\&style=for-the-badge\&color=blue)" alt="GitHub Followers" />
-&#x20; \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fcoderpankaj7699&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=brightgreen](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fcoderpankaj7699\&query=%24.public_repos\&label=Public%20Repos\&style=for-the-badge\&color=brightgreen)" alt="Public Repositories" />
-&#x20; \<img src="[https://img.shields.io/badge/Open%20To-Full--Time%20Opportunities-success?style=for-the-badge](https://img.shields.io/badge/Open%20To-Full--Time%20Opportunities-success?style=for-the-badge)" alt="Open to Opportunities" />
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=coderpankaj7699&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=coderpankaj7699\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" alt="Profile Views" />   \<img src="[https://img.shields.io/github/followers/coderpankaj7699?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/coderpankaj7699?label=Followers\&style=for-the-badge\&color=blue)" alt="GitHub Followers" />   \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fcoderpankaj7699&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=brightgreen](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fcoderpankaj7699\&query=%24.public_repos\&label=Public%20Repos\&style=for-the-badge\&color=brightgreen)" alt="Public Repositories" />   \<img src="[https://img.shields.io/badge/Open%20To-Full--Time%20Opportunities-success?style=for-the-badge](https://img.shields.io/badge/Open%20To-Full--Time%20Opportunities-success?style=for-the-badge)" alt="Open to Opportunities" /> \</p>
 
 ---
 
@@ -29,9 +24,7 @@
 
 ### Programming & Databases
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,mysql,mongodb,git,github&perline=6](https://skillicons.dev/icons?i=python,mysql,mongodb,git,github\&perline=6)" />
-\</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,mysql,mongodb,git,github&perline=6](https://skillicons.dev/icons?i=python,mysql,mongodb,git,github\&perline=6)" /> \</p>
 
 ### AI, Machine Learning & Generative AI
 
@@ -50,14 +43,7 @@
 
 ### Data Analysis & Development Tools
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)" />
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)" /> \</p>
 
 ---
 
@@ -94,26 +80,15 @@
 - Applied NLP-driven text analysis and rule-based semantic classification.
 - Focused on reducing manual effort in software design and UML modeling.
 
-\<p>
-&#x20; \<a href="[https://github.com/coderpankaj7699/UML-Diagram-Generator](https://github.com/coderpankaj7699/UML-Diagram-Generator)">
-&#x20;   \<img src="[https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="UML Diagram Generator Repository" />
-&#x20; \</a>
-\</p>
+\<p>   \<a href="[https://github.com/coderpankaj7699/UML-Diagram-Generator](https://github.com/coderpankaj7699/UML-Diagram-Generator)">     \<img src="[https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="UML Diagram Generator Repository" />   \</a> \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/coderpankaj7699?tab=repositories](https://github.com/coderpankaj7699?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore%20All%20Repositories-2962FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Repositories-2962FF?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore All Repositories" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/coderpankaj7699?tab=repositories](https://github.com/coderpankaj7699?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20All%20Repositories-2962FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Repositories-2962FF?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore All Repositories" />   \</a> \</p>
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img height="180" src="[https://github-stats-extended.vercel.app/api?username=coderpankaj7699&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-stats-extended.vercel.app/api?username=coderpankaj7699\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics including Stars and Commits" />
-&#x20; \<img height="180" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=coderpankaj7699&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-stats-extended.vercel.app/api/top-langs/?username=coderpankaj7699\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Programming Languages" />
-\</p>
+\<p align="center">   \<img height="180" src="[https://github-stats-extended.vercel.app/api?username=coderpankaj7699&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-stats-extended.vercel.app/api?username=coderpankaj7699\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics including Stars and Commits" />   \<img height="180" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=coderpankaj7699&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-stats-extended.vercel.app/api/top-langs/?username=coderpankaj7699\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Programming Languages" /> \</p>
 
 *The GitHub statistics card includes stars earned, commits, and other public repository statistics.*
 
@@ -129,9 +104,7 @@
 
 ## 📈 Contribution Activity & Commit Graph
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=coderpankaj7699&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=coderpankaj7699\&theme=tokyo-night\&hide_border=true\&area=true\&custom_title=Contribution%20Activity%20Graph)" alt="GitHub Contribution Activity and Commit Graph" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=coderpankaj7699&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=coderpankaj7699\&theme=tokyo-night\&hide_border=true\&area=true\&custom_title=Contribution%20Activity%20Graph)" alt="GitHub Contribution Activity and Commit Graph" /> \</p>
 
 ---
 
