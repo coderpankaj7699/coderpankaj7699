@@ -24,26 +24,22 @@
 
 ### Programming & Databases
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,mysql,mongodb,git,github&perline=6](https://skillicons.dev/icons?i=python,mysql,mongodb,git,github\&perline=6)" /> \</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,mysql,mongodb,git,github&perline=6](https://skillicons.dev/icons?i=python,mysql,mongodb,git,github\&perline=6)" alt="Programming and Database Skills" /> \</p>
 
 ### AI, Machine Learning & Generative AI
 
 \<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow&perline=6](https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow\&perline=6)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge\&logo=scikitlearn\&logoColor=orange)" />
-&#x20; \<img src="[https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Agentic%20AI-20232A?style=for-the-badge](https://img.shields.io/badge/Agentic%20AI-20232A?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/CrewAI-000000?style=for-the-badge](https://img.shields.io/badge/CrewAI-000000?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG-0066CC?style=for-the-badge](https://img.shields.io/badge/RAG-0066CC?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge\&logo=scikitlearn\&logoColor=orange)" alt="Machine Learning" />
+&#x20; \<img src="[https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" alt="Generative AI" />
+&#x20; \<img src="[https://img.shields.io/badge/Agentic%20AI-20232A?style=for-the-badge](https://img.shields.io/badge/Agentic%20AI-20232A?style=for-the-badge)" alt="Agentic AI" />
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)" alt="LangChain" />
+&#x20; \<img src="[https://img.shields.io/badge/CrewAI-000000?style=for-the-badge](https://img.shields.io/badge/CrewAI-000000?style=for-the-badge)" alt="CrewAI" />
+&#x20; \<img src="[https://img.shields.io/badge/RAG-0066CC?style=for-the-badge](https://img.shields.io/badge/RAG-0066CC?style=for-the-badge)" alt="RAG" />
 \</p>
 
 ### Data Analysis & Development Tools
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)" /> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy" />   \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" alt="Power BI" />   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit" />   \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)" alt="AWS" />   \<img src="[https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)" alt="Azure" /> \</p>
 
 ---
 
@@ -77,7 +73,7 @@
 **Technologies:** Python | NLP | Artificial Intelligence
 
 - Developed an AI-based tool to convert Software Requirement Specification (SRS) text into UML class diagrams.
-- Applied NLP-driven text analysis and rule-based semantic classification.
+- Applied NLP-driven text analysis and semantic classification.
 - Focused on reducing manual effort in software design and UML modeling.
 
 \<p>   \<a href="[https://github.com/coderpankaj7699/UML-Diagram-Generator](https://github.com/coderpankaj7699/UML-Diagram-Generator)">     \<img src="[https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Project-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="UML Diagram Generator Repository" />   \</a> \</p>
@@ -88,23 +84,24 @@
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img height="180" src="[https://github-stats-extended.vercel.app/api?username=coderpankaj7699&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-stats-extended.vercel.app/api?username=coderpankaj7699\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics including Stars and Commits" />   \<img height="180" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=coderpankaj7699&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-stats-extended.vercel.app/api/top-langs/?username=coderpankaj7699\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Programming Languages" /> \</p>
-
-*The GitHub statistics card includes stars earned, commits, and other public repository statistics.*
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-stats-extended.vercel.app/api?username=coderpankaj7699&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-stats-extended.vercel.app/api?username=coderpankaj7699\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />
+&#x20; \<img height="180" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=coderpankaj7699&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-stats-extended.vercel.app/api/top-langs/?username=coderpankaj7699\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Programming Languages" />
+\</p>
 
 ---
 
 ## 🔥 Contribution Streak
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=coderpankaj7699&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=coderpankaj7699\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=coderpankaj7699&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=coderpankaj7699\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
 
 ---
 
 ## 📈 Contribution Activity & Commit Graph
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=coderpankaj7699&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=coderpankaj7699\&theme=tokyo-night\&hide_border=true\&area=true\&custom_title=Contribution%20Activity%20Graph)" alt="GitHub Contribution Activity and Commit Graph" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=coderpankaj7699&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=coderpankaj7699\&theme=tokyo-night\&hide_border=true\&area=true\&custom_title=Contribution%20Activity%20Graph)" alt="GitHub Contribution Activity Graph" />
+\</p>
 
 ---
 
@@ -124,4 +121,6 @@
 
 \<h3 align="center">💡 Learning Every Day | Building with AI | Creating Impact\</h3>
 
-\<p align="center">   ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me. \</p>
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+\</p>
